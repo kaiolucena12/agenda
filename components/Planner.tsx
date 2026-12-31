@@ -199,7 +199,7 @@ export default function Planner(){
 
  return <div className="app-shell">
   <aside className="sidebar">
-   <a className="brand" onClick={()=>navigate('home')}><span className="brand-symbol"><Check size={24} strokeWidth={3}/></span><span>argus<span className="brand-sub">planner</span></span></a>
+   <a className="brand" onClick={()=>navigate('home')}><span className="brand-symbol"><Check size={24} strokeWidth={3}/></span><span>Kaio<span className="brand-sub">Agenda</span></span></a>
    <div className="sidebar-label">ESPAÇO PESSOAL</div>
    <nav>{navItems.map(n=><button className={'nav-link '+(page===n.id?'active':'')} key={n.id} onClick={()=>navigate(n.id)}><n.icon size={19}/><span>{n.label}</span>{n.id==='pending'&&pending.length>0&&<small>{pending.length}</small>}</button>)}</nav>
    <div className="side-divider"/>
