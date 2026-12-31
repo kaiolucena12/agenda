@@ -1,0 +1,22 @@
+ARGUS PLANNER — VERSÃO COMPLETA ATUALIZADA
+
+1. Pare o servidor antigo (Ctrl+C) e preserve a pasta antiga como backup.
+2. Extraia o ZIP inteiro para uma NOVA pasta, sem misturar arquivos antigos.
+3. Se você usa Supabase, copie o .env.local da pasta antiga para a raiz
+   da nova pasta argus-planner. Não execute novamente o SQL só por esta atualização.
+4. Abra a pasta argus-planner (onde está package.json) no VS Code.
+5. No terminal execute:
+   npm ci
+   npm run dev
+6. Abra http://localhost:3000
+
+Tela inicial: Agenda do dia, Demandas pendentes e Meus grupos.
+Os compromissos recorrentes de família, academia e boxe, os feriados e
+as outras funcionalidades continuam disponíveis.
+
+O arquivo .env.local não está incluído por segurança. Sem ele, a aplicação
+funciona em modo local. Consulte README.md para Supabase e notificações.
+Para evitar perda de dados locais, use o mesmo navegador e endereço (origem)
+do projeto antigo. Se possível, exporte o backup em Configurações.
+O arquivo INICIAR_WINDOWS.bat é um atalho alternativo para instalar as
+dependências (quando ausentes) e iniciar o servidor no Windows.
